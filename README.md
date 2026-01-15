@@ -7,7 +7,7 @@ I’m an Advanced Computing & Commerce student studying at the University of Syd
   → [Game Jam Project](https://github.com/FraserHue/Snake-Ranger)  
   Learned a lot about working under time pressure, scoping ideas realistically, and collaborating.
 
-- 🧩 **Participated in a university capstone project for an external client  **
+- 🧩 **Participated in a university capstone project for an external client**
   → [Capstone Project: Data Visualisation Web App](https://github.com/RenoPilot/RenoPilot.JS.DataHarvesting.Analysis1)  
   Contributed to developing a local-hosted web application that processed and displayed client data, gaining experience in requirements-driven development, teamwork, and presenting technical results in a usable form.
 
